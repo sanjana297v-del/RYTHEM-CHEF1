@@ -973,3 +973,7 @@ kbd {
 /* High-contrast focus ring for action buttons */
 .action-btn:focus-visible { outline: 3px solid #ffe28a; outline-offset: 2px; }
 
+
+/* Prevent text selection on HUD stats */
+.gameplay-hud { user-select: none; }
+
