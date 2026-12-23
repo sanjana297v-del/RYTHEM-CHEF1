@@ -981,3 +981,7 @@ kbd {
 /* Card entrance polish on level selection */
 .level-card { will-change: transform; }
 
+
+/* Print media rule to hide interactive overlays */
+@media print { .game-overlay, .cooking-controls { display: none !important; } }
+
