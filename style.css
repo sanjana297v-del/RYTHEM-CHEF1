@@ -985,3 +985,7 @@ kbd {
 /* Print media rule to hide interactive overlays */
 @media print { .game-overlay, .cooking-controls { display: none !important; } }
 
+
+/* Ensure smooth scrolling on long panels */
+html { scroll-behavior: smooth; }
+
