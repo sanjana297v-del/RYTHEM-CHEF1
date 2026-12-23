@@ -977,3 +977,7 @@ kbd {
 /* Prevent text selection on HUD stats */
 .gameplay-hud { user-select: none; }
 
+
+/* Card entrance polish on level selection */
+.level-card { will-change: transform; }
+
