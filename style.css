@@ -997,3 +997,7 @@ html { scroll-behavior: smooth; }
 /* Responsive font scaling for overlay headings */
 .overlay-card h2 { font-size: clamp(1.5rem, 3vw, 1.95rem); }
 
+
+/* Consistent cursor on disabled buttons */
+button:disabled { cursor: not-allowed; }
+
