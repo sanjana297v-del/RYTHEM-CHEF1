@@ -989,3 +989,7 @@ kbd {
 /* Ensure smooth scrolling on long panels */
 html { scroll-behavior: smooth; }
 
+
+/* Subtle border highlight on info cards */
+.info-card:hover { border-color: rgba(230, 57, 107, 0.35); }
+
