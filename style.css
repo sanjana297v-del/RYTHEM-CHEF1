@@ -1001,3 +1001,7 @@ html { scroll-behavior: smooth; }
 /* Consistent cursor on disabled buttons */
 button:disabled { cursor: not-allowed; }
 
+
+/* Improve contrast on muted text */
+.screen-subtitle { line-height: 1.4; }
+
