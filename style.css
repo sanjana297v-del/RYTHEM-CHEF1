@@ -969,3 +969,7 @@ kbd {
 /* Subtle scale feedback on HUD icon buttons */
 .btn-icon-only:active { transform: scale(0.92); }
 
+
+/* High-contrast focus ring for action buttons */
+.action-btn:focus-visible { outline: 3px solid #ffe28a; outline-offset: 2px; }
+
