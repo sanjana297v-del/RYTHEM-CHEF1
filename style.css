@@ -961,3 +961,7 @@ kbd {
 @keyframes badgePulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
 .new-best-badge { animation: badgePulse 1.4s ease-in-out infinite; }
 
+
+/* Smooth transition on health bar */
+.health-bar-fill { transition: width 0.22s ease, background 0.22s ease; }
+
