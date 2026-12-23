@@ -965,3 +965,7 @@ kbd {
 /* Smooth transition on health bar */
 .health-bar-fill { transition: width 0.22s ease, background 0.22s ease; }
 
+
+/* Subtle scale feedback on HUD icon buttons */
+.btn-icon-only:active { transform: scale(0.92); }
+
