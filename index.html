@@ -1,19 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Rhythm Chef (G0360) — A 2D musical cooking adventure built with HTML5 Canvas and Web Audio API." />
+  <meta name="description"
+    content="Rhythm Chef (G0360) — A 2D musical cooking adventure built with HTML5 Canvas and Web Audio API." />
   <meta name="theme-color" content="#e6396b" />
   <title>Rhythm Chef (G0360) — Musical Cooking Adventure</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
   <div id="app" class="app-shell">
     <!-- ==================== 1. MAIN MENU SCREEN ==================== -->
@@ -126,25 +128,32 @@
           <article class="info-card">
             <h3>⏱️ Rhythm Timing &amp; Scoring</h3>
             <ul class="styled-list">
-              <li><span class="tag tag-perfect">PERFECT</span> Exact timing! Awards <strong>100 + Combo × 15</strong> pts and restores <strong>+2 HP</strong>.</li>
-              <li><span class="tag tag-good">GOOD</span> Close timing! Awards <strong>50 + Combo × 5</strong> pts and builds combo.</li>
-              <li><span class="tag tag-miss">MISS</span> Wrong key, missed cue, or bad timing. Resets combo &amp; costs HP.</li>
+              <li><span class="tag tag-perfect">PERFECT</span> Exact timing! Awards <strong>100 + Combo × 15</strong>
+                pts and restores <strong>+2 HP</strong>.</li>
+              <li><span class="tag tag-good">GOOD</span> Close timing! Awards <strong>50 + Combo × 5</strong> pts and
+                builds combo.</li>
+              <li><span class="tag tag-miss">MISS</span> Wrong key, missed cue, or bad timing. Resets combo &amp; costs
+                HP.</li>
             </ul>
           </article>
 
           <article class="info-card">
             <h3>⚠️ Hazards &amp; Golden Bonus Cues</h3>
             <ul class="styled-list">
-              <li><strong>Hazard Cues (Level 2+):</strong> Marked with ☠️ / ⚠️. Do <strong>NOT</strong> press any cooking key! Avoiding them awards <strong>+25 pts</strong>.</li>
-              <li><strong>Golden Bonus Cues (Level 3+):</strong> Golden border &amp; ★ star! A PERFECT hit awards <strong>200 + Combo × 15</strong> pts.</li>
+              <li><strong>Hazard Cues (Level 2+):</strong> Marked with ☠️ / ⚠️. Do <strong>NOT</strong> press any
+                cooking key! Avoiding them awards <strong>+25 pts</strong>.</li>
+              <li><strong>Golden Bonus Cues (Level 3+):</strong> Golden border &amp; ★ star! A PERFECT hit awards
+                <strong>200 + Combo × 15</strong> pts.</li>
             </ul>
           </article>
 
           <article class="info-card">
             <h3>🔥 Burn Countdown &amp; Health</h3>
             <ul class="styled-list">
-              <li><strong>Burn Timer (Level 2+):</strong> Continuously counts down. Each successful hit adds <strong>+4.5s</strong>.</li>
-              <li>If the burn timer hits 0, food burns: <strong>-100 pts</strong>, <strong>-20 HP</strong>, and 1 mistake!</li>
+              <li><strong>Burn Timer (Level 2+):</strong> Continuously counts down. Each successful hit adds
+                <strong>+4.5s</strong>.</li>
+              <li>If the burn timer hits 0, food burns: <strong>-100 pts</strong>, <strong>-20 HP</strong>, and 1
+                mistake!</li>
               <li><strong>Level 4 Rule:</strong> Max 80 HP and defeat after <strong>5 mistakes</strong>.</li>
             </ul>
           </article>
@@ -242,9 +251,12 @@
             <span class="j-pill j-miss">M: <strong id="hud-miss">0</strong></span>
           </div>
           <div class="hud-controls">
-            <button id="btn-sound-game" class="btn-icon-only" type="button" title="Toggle Sound" aria-label="Toggle Sound">🔊</button>
-            <button id="btn-pause" class="btn-icon-only" type="button" title="Pause (P / Esc)" aria-label="Pause Game">⏸️</button>
-            <button id="btn-restart-hud" class="btn-icon-only" type="button" title="Restart (R)" aria-label="Restart Level">🔄</button>
+            <button id="btn-sound-game" class="btn-icon-only" type="button" title="Toggle Sound"
+              aria-label="Toggle Sound">🔊</button>
+            <button id="btn-pause" class="btn-icon-only" type="button" title="Pause (P / Esc)"
+              aria-label="Pause Game">⏸️</button>
+            <button id="btn-restart-hud" class="btn-icon-only" type="button" title="Restart (R)"
+              aria-label="Restart Level">🔄</button>
           </div>
         </div>
       </header>
@@ -267,7 +279,8 @@
         </div>
 
         <!-- Victory Overlay -->
-        <div id="overlay-victory" class="game-overlay hidden" role="dialog" aria-modal="true" aria-label="Level Complete">
+        <div id="overlay-victory" class="game-overlay hidden" role="dialog" aria-modal="true"
+          aria-label="Level Complete">
           <div class="overlay-card result-card victory-card">
             <div id="victory-new-best" class="new-best-badge hidden">★ NEW HIGH SCORE! ★</div>
             <h2>Dish Complete!</h2>
@@ -347,4 +360,5 @@
 
   <script src="game.js"></script>
 </body>
+
 </html>
