@@ -952,3 +952,7 @@ kbd {
     display: none;
   }
 }
+
+/* Subtle hover glow on unlocked level cards */
+.level-card:not(.level-locked):hover { box-shadow: 0 18px 40px rgba(230, 57, 107, 0.18); }
+
