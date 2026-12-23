@@ -993,3 +993,7 @@ html { scroll-behavior: smooth; }
 /* Subtle border highlight on info cards */
 .info-card:hover { border-color: rgba(230, 57, 107, 0.35); }
 
+
+/* Responsive font scaling for overlay headings */
+.overlay-card h2 { font-size: clamp(1.5rem, 3vw, 1.95rem); }
+
