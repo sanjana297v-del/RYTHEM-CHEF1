@@ -956,3 +956,8 @@ kbd {
 /* Subtle hover glow on unlocked level cards */
 .level-card:not(.level-locked):hover { box-shadow: 0 18px 40px rgba(230, 57, 107, 0.18); }
 
+
+/* Pulse animation for new high score badge */
+@keyframes badgePulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+.new-best-badge { animation: badgePulse 1.4s ease-in-out infinite; }
+
