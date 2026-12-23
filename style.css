@@ -1005,3 +1005,7 @@ button:disabled { cursor: not-allowed; }
 /* Improve contrast on muted text */
 .screen-subtitle { line-height: 1.4; }
 
+
+/* Prevent canvas context menu on long press */
+#game-canvas { touch-action: manipulation; }
+
